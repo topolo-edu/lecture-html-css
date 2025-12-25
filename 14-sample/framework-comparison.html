@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS 프레임워크 비교</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    }
+    .comparison-section {
+      margin: 3rem 0;
+    }
+    .code-block {
+      background: #1f2937;
+      color: #f9fafb;
+      padding: 1rem;
+      border-radius: 0.5rem;
+      overflow-x: auto;
+      margin-top: 0.5rem;
+    }
+    .code-block code {
+      font-family: 'Courier New', monospace;
+      font-size: 0.875rem;
+    }
+  </style>
+</head>
+<body class="bg-gray-50">
+  <div class="container py-5">
+    <h1 class="text-4xl font-bold mb-2">CSS 프레임워크 비교</h1>
+    <p class="text-gray-600 mb-5">같은 버튼을 순수 CSS, Bootstrap, Tailwind로 만들어봅니다</p>
+
+    <!-- 순수 CSS -->
+    <div class="comparison-section">
+      <h2 class="text-2xl font-semibold mb-3">1️⃣ 순수 CSS</h2>
+      <div class="bg-white p-4 rounded shadow-sm">
+        <button style="display: inline-block; padding: 0.75rem 1.5rem; background-color: #3B82F6; color: white; border: none; border-radius: 0.5rem; font-weight: 600; cursor: pointer; transition: background-color 0.3s;">
+          클릭하세요
+        </button>
+
+        <div class="code-block">
+          <code>&lt;button class="btn-primary"&gt;클릭하세요&lt;/button&gt;</code>
+        </div>
+
+        <p class="mt-3 text-sm text-gray-600">
+          ✅ 완전한 커스터마이징 가능<br>
+          ❌ CSS 파일에 30줄 이상 필요<br>
+          ❌ 파일을 왔다갔다 해야 함
+        </p>
+      </div>
+    </div>
+
+    <!-- Bootstrap -->
+    <div class="comparison-section">
+      <h2 class="text-2xl font-semibold mb-3">2️⃣ Bootstrap</h2>
+      <div class="bg-white p-4 rounded shadow-sm">
+        <button class="btn btn-primary btn-lg">클릭하세요</button>
+
+        <div class="code-block">
+          <code>&lt;button class="btn btn-primary btn-lg"&gt;클릭하세요&lt;/button&gt;</code>
+        </div>
+
+        <p class="mt-3 text-sm text-gray-600">
+          ✅ 매우 빠른 개발<br>
+          ✅ 일관된 디자인<br>
+          ❌ 커스터마이징 어려움<br>
+          ❌ "Bootstrap 느낌" 강함
+        </p>
+      </div>
+    </div>
+
+    <!-- Tailwind CSS -->
+    <div class="comparison-section">
+      <h2 class="text-2xl font-semibold mb-3">3️⃣ Tailwind CSS</h2>
+      <div class="bg-white p-4 rounded shadow-sm">
+        <button class="bg-blue-500 text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-700 transition-colors">
+          클릭하세요
+        </button>
+
+        <div class="code-block">
+          <code>&lt;button class="bg-blue-500 text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-700 transition-colors"&gt;<br>  클릭하세요<br>&lt;/button&gt;</code>
+        </div>
+
+        <p class="mt-3 text-sm text-gray-600">
+          ✅ 빠른 개발 + 자유로운 커스터마이징<br>
+          ✅ HTML만 보고 스타일 파악 가능<br>
+          ✅ 파일 크기 작음 (사용한 것만 포함)<br>
+          ⚠️ 처음엔 클래스가 많아 보일 수 있음
+        </p>
+      </div>
+    </div>
+
+    <!-- 비교 표 -->
+    <div class="comparison-section">
+      <h2 class="text-2xl font-semibold mb-3">📊 비교 요약</h2>
+      <div class="bg-white p-4 rounded shadow-sm overflow-x-auto">
+        <table class="table table-bordered">
+          <thead class="table-light">
+            <tr>
+              <th>항목</th>
+              <th>순수 CSS</th>
+              <th>Bootstrap</th>
+              <th>Tailwind</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>개발 속도</strong></td>
+              <td>느림</td>
+              <td>매우 빠름</td>
+              <td>빠름</td>
+            </tr>
+            <tr>
+              <td><strong>커스터마이징</strong></td>
+              <td>완전 자유</td>
+              <td>제한적</td>
+              <td>자유로움</td>
+            </tr>
+            <tr>
+              <td><strong>학습 곡선</strong></td>
+              <td>기본</td>
+              <td>쉬움</td>
+              <td>중간</td>
+            </tr>
+            <tr>
+              <td><strong>파일 크기</strong></td>
+              <td>작음</td>
+              <td>큼</td>
+              <td>작음</td>
+            </tr>
+            <tr>
+              <td><strong>유지보수</strong></td>
+              <td>어려움</td>
+              <td>쉬움</td>
+              <td>쉬움</td>
+            </tr>
+            <tr class="table-success">
+              <td><strong>추천 대상</strong></td>
+              <td>고급 개발자</td>
+              <td>빠른 프로토타입</td>
+              <td><strong>우리!</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- 결론 -->
+    <div class="bg-blue-50 border-l-4 border-blue-500 p-4 rounded mt-5">
+      <h3 class="text-xl font-semibold mb-2">💡 결론</h3>
+      <p class="mb-2">이 강의에서는 <strong>Tailwind CSS</strong>를 사용합니다!</p>
+      <ul class="list-disc ml-5 text-sm">
+        <li>초보자도 빠르게 배울 수 있음</li>
+        <li>자유로운 디자인 가능</li>
+        <li>실무에서도 많이 사용</li>
+        <li>포트폴리오에 좋음</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,330 @@
+/* 전체 레이아웃 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: #F3F4F6;
+  padding: 2rem;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+h1 {
+  color: #1F2937;
+  margin-bottom: 0.5rem;
+  font-size: 2rem;
+}
+
+/* ===== 폼 컴포넌트 ===== */
+/* 폼 하나에만 70줄 이상! */
+
+.form-demo {
+  display: flex;
+  justify-content: center;
+  margin: 2rem 0;
+}
+
+.form-container {
+  background: white;
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  padding: 2.5rem;
+  width: 100%;
+  max-width: 450px;
+}
+
+/* 폼 헤더 */
+.form-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.form-header h2 {
+  font-size: 1.875rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 0.5rem;
+}
+
+.form-header p {
+  color: #6B7280;
+  font-size: 0.95rem;
+}
+
+/* 폼 그룹 */
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+/* 폼 레이블 */
+.form-label {
+  display: block;
+  color: #374151;
+  font-weight: 600;
+  font-size: 0.875rem;
+  margin-bottom: 0.5rem;
+}
+
+/* 폼 인풋 */
+.form-input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 1px solid #D1D5DB;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  color: #111827;
+  background-color: white;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-input::placeholder {
+  color: #9CA3AF;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: #3B82F6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.form-input:hover {
+  border-color: #9CA3AF;
+}
+
+/* 폼 옵션 영역 */
+.form-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+/* 체크박스 그룹 */
+.checkbox-group {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.checkbox {
+  width: 1rem;
+  height: 1rem;
+  cursor: pointer;
+  accent-color: #3B82F6;
+}
+
+.checkbox-label {
+  font-size: 0.875rem;
+  color: #4B5563;
+  cursor: pointer;
+}
+
+/* 비밀번호 찾기 링크 */
+.forgot-password {
+  font-size: 0.875rem;
+  color: #3B82F6;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.forgot-password:hover {
+  color: #2563EB;
+  text-decoration: underline;
+}
+
+/* 제출 버튼 */
+.submit-button {
+  width: 100%;
+  padding: 0.875rem 1.5rem;
+  background-color: #3B82F6;
+  color: white;
+  border: none;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.submit-button:hover {
+  background-color: #2563EB;
+}
+
+.submit-button:active {
+  background-color: #1D4ED8;
+}
+
+/* 구분선 */
+.divider {
+  position: relative;
+  text-align: center;
+  margin: 1.5rem 0;
+}
+
+.divider::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background-color: #E5E7EB;
+}
+
+.divider span {
+  position: relative;
+  background-color: white;
+  padding: 0 1rem;
+  color: #9CA3AF;
+  font-size: 0.875rem;
+}
+
+/* Google 버튼 */
+.google-button {
+  width: 100%;
+  padding: 0.875rem 1.5rem;
+  background-color: white;
+  color: #374151;
+  border: 1px solid #D1D5DB;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  transition: background-color 0.2s, border-color 0.2s;
+}
+
+.google-button:hover {
+  background-color: #F9FAFB;
+  border-color: #9CA3AF;
+}
+
+.google-icon {
+  width: 20px;
+  height: 20px;
+}
+
+/* 회원가입 링크 */
+.signup-link {
+  text-align: center;
+  margin-top: 1.5rem;
+  font-size: 0.875rem;
+  color: #6B7280;
+}
+
+.signup-link a {
+  color: #3B82F6;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.signup-link a:hover {
+  color: #2563EB;
+  text-decoration: underline;
+}
+
+/* ===== 안내 섹션 ===== */
+.instructions {
+  background: white;
+  padding: 2rem;
+  border-radius: 0.5rem;
+  margin: 2rem 0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.instructions h2 {
+  color: #1F2937;
+  margin-bottom: 1rem;
+}
+
+.instructions ul {
+  margin-left: 1.5rem;
+  color: #4B5563;
+}
+
+.instructions li {
+  margin-bottom: 0.5rem;
+}
+
+.challenge {
+  background: #FEF3C7;
+  border-left: 4px solid #F59E0B;
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+  margin-top: 2rem;
+}
+
+.challenge h2 {
+  color: #92400E;
+  margin-bottom: 0.75rem;
+}
+
+.challenge p {
+  color: #78350F;
+  line-height: 1.8;
+}
+
+/* ===== 반응형 처리 ===== */
+/* 태블릿 */
+@media (max-width: 768px) {
+  body {
+    padding: 1rem;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  .form-container {
+    padding: 2rem;
+  }
+
+  .form-header h2 {
+    font-size: 1.5rem;
+  }
+}
+
+/* 모바일 */
+@media (max-width: 480px) {
+  body {
+    padding: 0.5rem;
+  }
+
+  h1 {
+    font-size: 1.25rem;
+  }
+
+  .form-container {
+    padding: 1.5rem;
+  }
+
+  .form-header h2 {
+    font-size: 1.25rem;
+  }
+
+  .form-options {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+
+  .submit-button, .google-button {
+    padding: 0.75rem 1.25rem;
+    font-size: 0.875rem;
+  }
+
+  .instructions, .challenge {
+    padding: 1rem;
+  }
+}

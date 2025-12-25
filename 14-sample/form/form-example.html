@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS 폼 예시</title>
+  <link rel="stylesheet" href="form-style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>순수 CSS로 폼 만들기</h1>
+    <p>로그인 폼 하나를 만드는데 필요한 CSS를 확인해보세요!</p>
+
+    <div class="form-demo">
+      <div class="form-container">
+        <div class="form-header">
+          <h2>로그인</h2>
+          <p>계정에 로그인하세요</p>
+        </div>
+
+        <form class="login-form">
+          <div class="form-group">
+            <label for="email" class="form-label">이메일</label>
+            <input
+              type="email"
+              id="email"
+              class="form-input"
+              placeholder="name@example.com"
+              required
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="password" class="form-label">비밀번호</label>
+            <input
+              type="password"
+              id="password"
+              class="form-input"
+              placeholder="••••••••"
+              required
+            >
+          </div>
+
+          <div class="form-options">
+            <div class="checkbox-group">
+              <input type="checkbox" id="remember" class="checkbox">
+              <label for="remember" class="checkbox-label">로그인 상태 유지</label>
+            </div>
+            <a href="#" class="forgot-password">비밀번호 찾기</a>
+          </div>
+
+          <button type="submit" class="submit-button">로그인</button>
+
+          <div class="divider">
+            <span>또는</span>
+          </div>
+
+          <button type="button" class="google-button">
+            <svg class="google-icon" viewBox="0 0 24 24">
+              <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/>
+              <path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/>
+              <path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/>
+              <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/>
+            </svg>
+            Google로 계속하기
+          </button>
+
+          <p class="signup-link">
+            계정이 없으신가요? <a href="#">회원가입</a>
+          </p>
+        </form>
+      </div>
+    </div>
+
+    <div class="instructions">
+      <h2>CSS 파일을 확인해보세요</h2>
+      <p>form-style.css 파일을 열어보면...</p>
+      <ul>
+        <li>폼 하나에 <strong>70줄 이상</strong>의 CSS 코드</li>
+        <li>input, label, button 각각 스타일링</li>
+        <li>focus 상태, hover 상태 모두 처리</li>
+        <li>체크박스, 링크, 구분선까지...</li>
+        <li>반응형 처리도 별도로 추가</li>
+      </ul>
+    </div>
+
+    <div class="challenge">
+      <h2>상상해보세요</h2>
+      <p>
+        로그인 폼 하나에 이렇게 많은 CSS가 필요합니다.<br>
+        회원가입 폼, 문의 폼, 설정 폼까지 추가하면?<br>
+        각 폼마다 비슷한 스타일을 계속 반복해서 작성해야 합니다.<br>
+        <strong>코드 중복과 유지보수의 악몽!</strong>
+      </p>
+    </div>
+  </div>
+</body>
+</html>

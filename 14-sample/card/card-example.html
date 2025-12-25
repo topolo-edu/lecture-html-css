@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS 카드 예시</title>
+  <link rel="stylesheet" href="card-style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>순수 CSS로 카드 만들기</h1>
+    <p>아래 카드의 스타일을 확인해보세요. CSS 파일을 열어보면...</p>
+
+    <div class="card-demo">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=400&h=250&fit=crop" alt="노트북" class="card-image">
+        <div class="card-content">
+          <h2 class="card-title">웹 개발 프로젝트</h2>
+          <p class="card-description">
+            HTML, CSS, JavaScript를 활용한 반응형 웹사이트 제작 프로젝트입니다.
+            사용자 경험을 최우선으로 고려한 디자인을 구현했습니다.
+          </p>
+          <div class="card-tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+          </div>
+          <a href="#" class="card-button">자세히 보기</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="instructions">
+      <h2>CSS 파일을 확인해보세요</h2>
+      <p>card-style.css 파일을 열어보면...</p>
+      <ul>
+        <li>카드 하나에 <strong>50줄 이상</strong>의 CSS 코드</li>
+        <li>그림자, 호버 효과, 반응형 처리 등 모두 직접 작성</li>
+        <li>태그 3개 스타일도 별도로...</li>
+        <li>만약 카드가 10개라면? 색상을 바꾸려면?</li>
+      </ul>
+    </div>
+
+    <div class="challenge">
+      <h2>느껴보셨나요?</h2>
+      <p>
+        이 카드 하나를 만드는데 많은 CSS 코드가 필요합니다.<br>
+        실제 웹사이트에는 수십 개의 카드가 있을 수 있고,<br>
+        각각 다른 스타일이 필요할 수도 있습니다.<br>
+        <strong>CSS 관리가 점점 복잡해집니다!</strong>
+      </p>
+    </div>
+  </div>
+</body>
+</html>
