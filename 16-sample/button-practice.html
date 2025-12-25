@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>버튼 컴포넌트 연습 - 16차시</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 p-8">
+  <div class="max-w-4xl mx-auto">
+    <h1 class="text-3xl font-bold mb-8 text-gray-800">버튼 컴포넌트 연습</h1>
+
+    <!-- Primary 버튼 -->
+    <section class="mb-12">
+      <h2 class="text-2xl font-bold mb-4 text-gray-800">1. Primary 버튼</h2>
+      <p class="text-gray-600 mb-4">배경색이 채워진 버튼. 가장 중요한 액션에 사용합니다.</p>
+
+      <button class="bg-blue-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-700 transition-colors">
+        프로젝트 보기
+      </button>
+    </section>
+
+    <!-- Outline 버튼 -->
+    <section class="mb-12">
+      <h2 class="text-2xl font-bold mb-4 text-gray-800">2. Outline 버튼</h2>
+      <p class="text-gray-600 mb-4">테두리만 있는 버튼. 부가적인 액션에 사용합니다.</p>
+
+      <button class="border-2 border-blue-600 text-blue-600 px-6 py-3 rounded-lg font-semibold hover:bg-blue-600 hover:text-white transition-all">
+        이력서 다운로드
+      </button>
+    </section>
+
+    <!-- 버튼 크기 변형 -->
+    <section class="mb-12">
+      <h2 class="text-2xl font-bold mb-4 text-gray-800">3. 버튼 크기 변형</h2>
+      <p class="text-gray-600 mb-4">상황에 따라 버튼의 크기를 조절할 수 있습니다.</p>
+
+      <div class="space-x-4 space-y-2">
+        <!-- 작은 버튼 -->
+        <button class="bg-blue-600 text-white px-4 py-2 text-sm rounded-lg hover:bg-blue-700 transition-colors">
+          Small
+        </button>
+
+        <!-- 중간 버튼 (기본) -->
+        <button class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition-colors">
+          Medium
+        </button>
+
+        <!-- 큰 버튼 -->
+        <button class="bg-blue-600 text-white px-8 py-4 text-lg rounded-lg hover:bg-blue-700 transition-colors">
+          Large
+        </button>
+      </div>
+
+      <div class="mt-6 bg-white p-4 rounded-lg">
+        <p class="text-sm text-gray-600 mb-2"><strong>크기 조절 클래스:</strong></p>
+        <ul class="text-sm text-gray-600 list-disc list-inside space-y-1">
+          <li><code class="bg-gray-100 px-2 py-1 rounded">Small</code>: px-4 py-2 text-sm</li>
+          <li><code class="bg-gray-100 px-2 py-1 rounded">Medium</code>: px-6 py-3 (기본)</li>
+          <li><code class="bg-gray-100 px-2 py-1 rounded">Large</code>: px-8 py-4 text-lg</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 다양한 색상 버튼 -->
+    <section class="mb-12">
+      <h2 class="text-2xl font-bold mb-4 text-gray-800">4. 다양한 색상 버튼</h2>
+      <p class="text-gray-600 mb-4">색상을 변경하여 다른 느낌을 줄 수 있습니다.</p>
+
+      <div class="space-x-4 space-y-2">
+        <button class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition-colors">
+          Blue
+        </button>
+
+        <button class="bg-green-600 text-white px-6 py-3 rounded-lg hover:bg-green-700 transition-colors">
+          Green
+        </button>
+
+        <button class="bg-red-600 text-white px-6 py-3 rounded-lg hover:bg-red-700 transition-colors">
+          Red
+        </button>
+
+        <button class="bg-purple-600 text-white px-6 py-3 rounded-lg hover:bg-purple-700 transition-colors">
+          Purple
+        </button>
+
+        <button class="bg-gray-600 text-white px-6 py-3 rounded-lg hover:bg-gray-700 transition-colors">
+          Gray
+        </button>
+      </div>
+    </section>
+
+    <!-- 실습 영역 -->
+    <section class="mb-12">
+      <h2 class="text-2xl font-bold mb-4 text-gray-800">💡 실습 영역</h2>
+      <div class="bg-yellow-50 border-2 border-yellow-300 rounded-lg p-6">
+        <h3 class="text-xl font-bold mb-4 text-gray-800">과제: 나만의 버튼 만들기</h3>
+        <p class="text-gray-600 mb-4">아래에 본인만의 버튼을 만들어보세요!</p>
+
+        <!-- 여기에 버튼을 추가하세요 -->
+        <div class="space-x-4">
+          <!-- 예시 -->
+          <button class="bg-pink-600 text-white px-6 py-3 rounded-lg hover:bg-pink-700 transition-colors">
+            나만의 버튼
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 클래스 참고표 -->
+    <section class="mb-12">
+      <h2 class="text-2xl font-bold mb-4 text-gray-800">📚 자주 사용하는 버튼 클래스</h2>
+      <div class="bg-white rounded-lg shadow-md overflow-hidden">
+        <table class="w-full text-left">
+          <thead class="bg-gray-100">
+            <tr>
+              <th class="px-6 py-3 text-sm font-semibold text-gray-700">분류</th>
+              <th class="px-6 py-3 text-sm font-semibold text-gray-700">클래스</th>
+              <th class="px-6 py-3 text-sm font-semibold text-gray-700">설명</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-gray-200">
+            <tr>
+              <td class="px-6 py-4 text-sm text-gray-600">배경색</td>
+              <td class="px-6 py-4 text-sm font-mono text-blue-600">bg-blue-600</td>
+              <td class="px-6 py-4 text-sm text-gray-600">파란색 배경</td>
+            </tr>
+            <tr>
+              <td class="px-6 py-4 text-sm text-gray-600">텍스트 색</td>
+              <td class="px-6 py-4 text-sm font-mono text-blue-600">text-white</td>
+              <td class="px-6 py-4 text-sm text-gray-600">흰색 텍스트</td>
+            </tr>
+            <tr>
+              <td class="px-6 py-4 text-sm text-gray-600">패딩</td>
+              <td class="px-6 py-4 text-sm font-mono text-blue-600">px-6 py-3</td>
+              <td class="px-6 py-4 text-sm text-gray-600">좌우 1.5rem, 상하 0.75rem</td>
+            </tr>
+            <tr>
+              <td class="px-6 py-4 text-sm text-gray-600">둥글기</td>
+              <td class="px-6 py-4 text-sm font-mono text-blue-600">rounded-lg</td>
+              <td class="px-6 py-4 text-sm text-gray-600">큰 모서리 둥글기</td>
+            </tr>
+            <tr>
+              <td class="px-6 py-4 text-sm text-gray-600">테두리</td>
+              <td class="px-6 py-4 text-sm font-mono text-blue-600">border-2</td>
+              <td class="px-6 py-4 text-sm text-gray-600">테두리 두께 2px</td>
+            </tr>
+            <tr>
+              <td class="px-6 py-4 text-sm text-gray-600">호버</td>
+              <td class="px-6 py-4 text-sm font-mono text-blue-600">hover:bg-blue-700</td>
+              <td class="px-6 py-4 text-sm text-gray-600">호버 시 더 진한 색</td>
+            </tr>
+            <tr>
+              <td class="px-6 py-4 text-sm text-gray-600">전환</td>
+              <td class="px-6 py-4 text-sm font-mono text-blue-600">transition-colors</td>
+              <td class="px-6 py-4 text-sm text-gray-600">부드러운 색상 전환</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+  </div>
+</body>
+</html>

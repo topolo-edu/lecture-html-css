@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>김영수 - Frontend Developer 포트폴리오</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50">
+
+  <!-- Header (Sticky Navigation) -->
+  <header class="sticky top-0 z-50 bg-white shadow-md">
+    <nav class="max-w-6xl mx-auto px-6 py-4">
+      <div class="flex justify-between items-center">
+        <!-- Logo -->
+        <div class="text-2xl font-bold text-blue-600">
+          YS.Kim
+        </div>
+        <!-- Navigation Menu -->
+        <div class="hidden md:flex space-x-8">
+          <a href="#hero" class="text-gray-700 hover:text-blue-600 font-semibold transition-colors">Home</a>
+          <a href="#projects" class="text-gray-700 hover:text-blue-600 font-semibold transition-colors">Projects</a>
+          <a href="#about" class="text-gray-700 hover:text-blue-600 font-semibold transition-colors">About</a>
+          <a href="#skills" class="text-gray-700 hover:text-blue-600 font-semibold transition-colors">Skills</a>
+          <a href="#certifications" class="text-gray-700 hover:text-blue-600 font-semibold transition-colors">Certifications</a>
+          <a href="#contact" class="text-gray-700 hover:text-blue-600 font-semibold transition-colors">Contact</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero Section (Fullscreen) -->
+  <section id="hero" class="relative h-screen flex items-center justify-center">
+    <!-- Background Image with Overlay -->
+    <div class="absolute inset-0 bg-gradient-to-r from-blue-900 to-purple-900 opacity-90"></div>
+    <div class="absolute inset-0 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=1600&h=900&fit=crop'); opacity: 0.3;"></div>
+
+    <!-- Hero Content -->
+    <div class="relative z-10 text-center text-white px-6">
+      <h1 class="text-5xl md:text-6xl font-bold mb-6">
+        안녕하세요, <br class="md:hidden">김영수입니다
+      </h1>
+      <p class="text-xl md:text-2xl mb-8 text-gray-200">
+        사용자 경험을 최우선으로 생각하는 Frontend Developer
+      </p>
+      <div class="flex flex-col md:flex-row gap-4 justify-center">
+        <a href="#projects" class="bg-blue-600 text-white px-8 py-4 rounded-lg font-semibold hover:bg-blue-700 transition-colors text-lg">
+          프로젝트 보기
+        </a>
+        <a href="#contact" class="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-blue-900 transition-all text-lg">
+          연락하기
+        </a>
+      </div>
+    </div>
+
+    <!-- Scroll Down Indicator -->
+    <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+      <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+      </svg>
+    </div>
+  </section>
+
+  <!-- Projects Section (Image Cards with Grid) -->
+  <section id="projects" class="py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="text-center mb-12">
+        <h2 class="text-4xl font-bold text-gray-800 mb-4">Projects</h2>
+        <p class="text-lg text-gray-600">제가 진행한 프로젝트를 소개합니다</p>
+      </div>
+
+      <!-- Grid: 1열(모바일), 2열(태블릿), 3열(데스크탑) -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <!-- Project Card 1 -->
+        <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-2xl hover:-translate-y-2 transition-all duration-300">
+          <img
+            src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&h=400&fit=crop"
+            alt="포트폴리오 웹사이트"
+            class="w-full h-56 object-cover"
+          >
+          <div class="p-6">
+            <h3 class="text-2xl font-bold mb-2 text-gray-800">포트폴리오 웹사이트</h3>
+            <p class="text-gray-600 mb-4">
+              Tailwind CSS를 활용한 반응형 포트폴리오 사이트
+            </p>
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span class="bg-blue-100 text-blue-600 px-3 py-1 rounded-full text-sm font-semibold">HTML</span>
+              <span class="bg-blue-100 text-blue-600 px-3 py-1 rounded-full text-sm font-semibold">Tailwind</span>
+              <span class="bg-blue-100 text-blue-600 px-3 py-1 rounded-full text-sm font-semibold">Vercel</span>
+            </div>
+            <a href="#" class="text-blue-600 hover:text-blue-700 font-semibold">자세히 보기 →</a>
+          </div>
+        </div>
+
+        <!-- Project Card 2 -->
+        <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-2xl hover:-translate-y-2 transition-all duration-300">
+          <img
+            src="https://images.unsplash.com/photo-1557821552-17105176677c?w=600&h=400&fit=crop"
+            alt="쇼핑몰 웹사이트"
+            class="w-full h-56 object-cover"
+          >
+          <div class="p-6">
+            <h3 class="text-2xl font-bold mb-2 text-gray-800">E-Commerce 플랫폼</h3>
+            <p class="text-gray-600 mb-4">
+              React와 Redux를 활용한 전자상거래 플랫폼
+            </p>
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span class="bg-green-100 text-green-600 px-3 py-1 rounded-full text-sm font-semibold">React</span>
+              <span class="bg-green-100 text-green-600 px-3 py-1 rounded-full text-sm font-semibold">Redux</span>
+              <span class="bg-green-100 text-green-600 px-3 py-1 rounded-full text-sm font-semibold">Node.js</span>
+            </div>
+            <a href="#" class="text-blue-600 hover:text-blue-700 font-semibold">자세히 보기 →</a>
+          </div>
+        </div>
+
+        <!-- Project Card 3 -->
+        <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-2xl hover:-translate-y-2 transition-all duration-300">
+          <img
+            src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600&h=400&fit=crop"
+            alt="대시보드"
+            class="w-full h-56 object-cover"
+          >
+          <div class="p-6">
+            <h3 class="text-2xl font-bold mb-2 text-gray-800">관리자 대시보드</h3>
+            <p class="text-gray-600 mb-4">
+              실시간 데이터 시각화 대시보드 구축
+            </p>
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span class="bg-purple-100 text-purple-600 px-3 py-1 rounded-full text-sm font-semibold">Vue.js</span>
+              <span class="bg-purple-100 text-purple-600 px-3 py-1 rounded-full text-sm font-semibold">Chart.js</span>
+              <span class="bg-purple-100 text-purple-600 px-3 py-1 rounded-full text-sm font-semibold">Firebase</span>
+            </div>
+            <a href="#" class="text-blue-600 hover:text-blue-700 font-semibold">자세히 보기 →</a>
+          </div>
+        </div>
+
+        <!-- Project Card 4 -->
+        <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-2xl hover:-translate-y-2 transition-all duration-300">
+          <img
+            src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=600&h=400&fit=crop"
+            alt="모바일 앱"
+            class="w-full h-56 object-cover"
+          >
+          <div class="p-6">
+            <h3 class="text-2xl font-bold mb-2 text-gray-800">날씨 앱</h3>
+            <p class="text-gray-600 mb-4">
+              실시간 날씨 정보 제공 Progressive Web App
+            </p>
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span class="bg-blue-100 text-blue-600 px-3 py-1 rounded-full text-sm font-semibold">JavaScript</span>
+              <span class="bg-blue-100 text-blue-600 px-3 py-1 rounded-full text-sm font-semibold">PWA</span>
+              <span class="bg-blue-100 text-blue-600 px-3 py-1 rounded-full text-sm font-semibold">API</span>
+            </div>
+            <a href="#" class="text-blue-600 hover:text-blue-700 font-semibold">자세히 보기 →</a>
+          </div>
+        </div>
+
+        <!-- Project Card 5 -->
+        <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-2xl hover:-translate-y-2 transition-all duration-300">
+          <img
+            src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=400&fit=crop"
+            alt="블로그"
+            class="w-full h-56 object-cover"
+          >
+          <div class="p-6">
+            <h3 class="text-2xl font-bold mb-2 text-gray-800">개발 블로그</h3>
+            <p class="text-gray-600 mb-4">
+              Next.js 기반 정적 블로그 생성 시스템
+            </p>
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span class="bg-green-100 text-green-600 px-3 py-1 rounded-full text-sm font-semibold">Next.js</span>
+              <span class="bg-green-100 text-green-600 px-3 py-1 rounded-full text-sm font-semibold">Markdown</span>
+              <span class="bg-green-100 text-green-600 px-3 py-1 rounded-full text-sm font-semibold">Vercel</span>
+            </div>
+            <a href="#" class="text-blue-600 hover:text-blue-700 font-semibold">자세히 보기 →</a>
+          </div>
+        </div>
+
+        <!-- Project Card 6 -->
+        <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-2xl hover:-translate-y-2 transition-all duration-300">
+          <img
+            src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=600&h=400&fit=crop"
+            alt="협업 도구"
+            class="w-full h-56 object-cover"
+          >
+          <div class="p-6">
+            <h3 class="text-2xl font-bold mb-2 text-gray-800">팀 협업 도구</h3>
+            <p class="text-gray-600 mb-4">
+              실시간 협업을 위한 칸반보드 애플리케이션
+            </p>
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span class="bg-purple-100 text-purple-600 px-3 py-1 rounded-full text-sm font-semibold">React</span>
+              <span class="bg-purple-100 text-purple-600 px-3 py-1 rounded-full text-sm font-semibold">Socket.io</span>
+              <span class="bg-purple-100 text-purple-600 px-3 py-1 rounded-full text-sm font-semibold">MongoDB</span>
+            </div>
+            <a href="#" class="text-blue-600 hover:text-blue-700 font-semibold">자세히 보기 →</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-20 bg-gray-50">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="text-center mb-12">
+        <h2 class="text-4xl font-bold text-gray-800 mb-4">About Me</h2>
+        <p class="text-lg text-gray-600">끊임없이 배우고 성장하는 개발자입니다</p>
+      </div>
+
+      <div class="flex flex-col md:flex-row items-center gap-12">
+        <!-- Profile Image -->
+        <div class="w-full md:w-1/3">
+          <img
+            src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop"
+            alt="Profile"
+            class="rounded-full w-64 h-64 mx-auto object-cover shadow-lg"
+          >
+        </div>
+
+        <!-- About Text -->
+        <div class="w-full md:w-2/3">
+          <h3 class="text-2xl font-bold text-gray-800 mb-4">안녕하세요!</h3>
+          <p class="text-gray-600 mb-4 leading-relaxed">
+            저는 사용자 경험을 최우선으로 생각하는 프론트엔드 개발자 김영수입니다.
+            3년간의 실무 경험을 바탕으로 HTML, CSS, JavaScript를 활용한
+            다양한 웹 애플리케이션을 개발해왔습니다.
+          </p>
+          <p class="text-gray-600 mb-4 leading-relaxed">
+            특히 React와 Vue.js를 활용한 SPA(Single Page Application) 개발에
+            강점을 가지고 있으며, 반응형 웹 디자인과 웹 접근성을 중요하게 생각합니다.
+          </p>
+          <p class="text-gray-600 mb-6 leading-relaxed">
+            항상 새로운 기술을 배우고 적용하는 것을 즐기며,
+            팀원들과의 협업을 통해 더 나은 결과물을 만들어내는 것을 목표로 합니다.
+          </p>
+
+          <div class="flex gap-4">
+            <a href="#contact" class="bg-blue-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-700 transition-colors">
+              연락하기
+            </a>
+            <a href="#" class="border-2 border-blue-600 text-blue-600 px-6 py-3 rounded-lg font-semibold hover:bg-blue-600 hover:text-white transition-all">
+              이력서 다운로드
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section (Hover Effect Cards) -->
+  <section id="skills" class="py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="text-center mb-12">
+        <h2 class="text-4xl font-bold text-gray-800 mb-4">Skills</h2>
+        <p class="text-lg text-gray-600">보유 기술 스택</p>
+      </div>
+
+      <!-- Grid: 2열(모바일), 4열(데스크탑) -->
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+
+        <!-- Skill Card 1 -->
+        <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 cursor-pointer text-center">
+          <div class="text-5xl mb-4">🌐</div>
+          <h3 class="text-xl font-bold mb-2 text-gray-800">HTML/CSS</h3>
+          <p class="text-gray-600 text-sm">시맨틱 마크업<br>반응형 디자인</p>
+        </div>
+
+        <!-- Skill Card 2 -->
+        <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 cursor-pointer text-center">
+          <div class="text-5xl mb-4">⚡</div>
+          <h3 class="text-xl font-bold mb-2 text-gray-800">JavaScript</h3>
+          <p class="text-gray-600 text-sm">ES6+ 문법<br>비동기 처리</p>
+        </div>
+
+        <!-- Skill Card 3 -->
+        <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 cursor-pointer text-center">
+          <div class="text-5xl mb-4">⚛️</div>
+          <h3 class="text-xl font-bold mb-2 text-gray-800">React</h3>
+          <p class="text-gray-600 text-sm">Hooks<br>State Management</p>
+        </div>
+
+        <!-- Skill Card 4 -->
+        <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 cursor-pointer text-center">
+          <div class="text-5xl mb-4">🎨</div>
+          <h3 class="text-xl font-bold mb-2 text-gray-800">Tailwind CSS</h3>
+          <p class="text-gray-600 text-sm">Utility-First<br>반응형 구현</p>
+        </div>
+
+        <!-- Skill Card 5 -->
+        <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 cursor-pointer text-center">
+          <div class="text-5xl mb-4">💚</div>
+          <h3 class="text-xl font-bold mb-2 text-gray-800">Vue.js</h3>
+          <p class="text-gray-600 text-sm">Composition API<br>Vuex</p>
+        </div>
+
+        <!-- Skill Card 6 -->
+        <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 cursor-pointer text-center">
+          <div class="text-5xl mb-4">🔷</div>
+          <h3 class="text-xl font-bold mb-2 text-gray-800">TypeScript</h3>
+          <p class="text-gray-600 text-sm">타입 안정성<br>인터페이스</p>
+        </div>
+
+        <!-- Skill Card 7 -->
+        <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 cursor-pointer text-center">
+          <div class="text-5xl mb-4">🔧</div>
+          <h3 class="text-xl font-bold mb-2 text-gray-800">Git</h3>
+          <p class="text-gray-600 text-sm">버전 관리<br>협업 워크플로우</p>
+        </div>
+
+        <!-- Skill Card 8 -->
+        <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 cursor-pointer text-center">
+          <div class="text-5xl mb-4">🎯</div>
+          <h3 class="text-xl font-bold mb-2 text-gray-800">Figma</h3>
+          <p class="text-gray-600 text-sm">UI/UX 디자인<br>프로토타이핑</p>
+        </div>
+
+      </div>
+
+      <!-- Skill Tags -->
+      <div class="mt-12 text-center">
+        <h3 class="text-xl font-bold text-gray-800 mb-6">기타 기술</h3>
+        <div class="flex flex-wrap justify-center gap-3">
+          <span class="bg-blue-100 text-blue-600 px-4 py-2 rounded-full text-sm font-semibold">Node.js</span>
+          <span class="bg-blue-100 text-blue-600 px-4 py-2 rounded-full text-sm font-semibold">Express</span>
+          <span class="bg-green-100 text-green-600 px-4 py-2 rounded-full text-sm font-semibold">Next.js</span>
+          <span class="bg-green-100 text-green-600 px-4 py-2 rounded-full text-sm font-semibold">Nuxt.js</span>
+          <span class="bg-purple-100 text-purple-600 px-4 py-2 rounded-full text-sm font-semibold">MongoDB</span>
+          <span class="bg-purple-100 text-purple-600 px-4 py-2 rounded-full text-sm font-semibold">Firebase</span>
+          <span class="bg-gray-100 text-gray-600 px-4 py-2 rounded-full text-sm font-semibold">Webpack</span>
+          <span class="bg-gray-100 text-gray-600 px-4 py-2 rounded-full text-sm font-semibold">Vite</span>
+          <span class="bg-yellow-100 text-yellow-700 px-4 py-2 rounded-full text-sm font-semibold">Jest</span>
+          <span class="bg-yellow-100 text-yellow-700 px-4 py-2 rounded-full text-sm font-semibold">Cypress</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications Section (Badges) -->
+  <section id="certifications" class="py-20 bg-gray-50">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="text-center mb-12">
+        <h2 class="text-4xl font-bold text-gray-800 mb-4">Certifications</h2>
+        <p class="text-lg text-gray-600">자격증 및 수상 내역</p>
+      </div>
+
+      <div class="flex flex-wrap justify-center gap-4">
+        <span class="inline-block bg-yellow-100 text-yellow-700 px-6 py-3 rounded-full text-base font-bold shadow-md">
+          🏆 정보처리기사
+        </span>
+        <span class="inline-block bg-blue-100 text-blue-700 px-6 py-3 rounded-full text-base font-bold shadow-md">
+          📜 웹디자인기능사
+        </span>
+        <span class="inline-block bg-green-100 text-green-700 px-6 py-3 rounded-full text-base font-bold shadow-md">
+          ⭐ SQLD
+        </span>
+        <span class="inline-block bg-red-100 text-red-700 px-6 py-3 rounded-full text-base font-bold shadow-md">
+          🎖️ 공개SW 해커톤 대상
+        </span>
+        <span class="inline-block bg-purple-100 text-purple-700 px-6 py-3 rounded-full text-base font-bold shadow-md">
+          🎓 컴퓨터공학 학사
+        </span>
+        <span class="inline-block bg-pink-100 text-pink-700 px-6 py-3 rounded-full text-base font-bold shadow-md">
+          💎 우수 프로젝트상
+        </span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section id="contact" class="py-20 bg-gradient-to-r from-blue-600 to-purple-600 text-white">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <h2 class="text-4xl font-bold mb-4">함께 일하고 싶으신가요?</h2>
+      <p class="text-xl mb-8">
+        프로젝트 문의나 협업 제안은 언제든 환영합니다
+      </p>
+      <div class="flex flex-col md:flex-row gap-4 justify-center">
+        <a href="mailto:youngsu.kim@email.com" class="bg-white text-blue-600 px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition-colors text-lg">
+          이메일 보내기
+        </a>
+        <a href="https://github.com" target="_blank" class="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-blue-600 transition-all text-lg">
+          GitHub 보기
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-300 py-12">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+        <!-- About -->
+        <div>
+          <h3 class="text-xl font-bold text-white mb-4">YS.Kim</h3>
+          <p class="text-gray-400">
+            사용자 경험을 최우선으로 생각하는<br>
+            Frontend Developer
+          </p>
+        </div>
+
+        <!-- Links -->
+        <div>
+          <h3 class="text-xl font-bold text-white mb-4">Links</h3>
+          <ul class="space-y-2">
+            <li><a href="#projects" class="hover:text-white transition-colors">Projects</a></li>
+            <li><a href="#about" class="hover:text-white transition-colors">About</a></li>
+            <li><a href="#skills" class="hover:text-white transition-colors">Skills</a></li>
+            <li><a href="#certifications" class="hover:text-white transition-colors">Certifications</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div>
+          <h3 class="text-xl font-bold text-white mb-4">Contact</h3>
+          <ul class="space-y-2">
+            <li>📧 youngsu.kim@email.com</li>
+            <li>📱 010-1234-5678</li>
+            <li>🔗 <a href="#" class="hover:text-white transition-colors">GitHub</a></li>
+            <li>🔗 <a href="#" class="hover:text-white transition-colors">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="border-t border-gray-700 pt-8 text-center text-gray-400">
+        <p>&copy; 2024 김영수. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

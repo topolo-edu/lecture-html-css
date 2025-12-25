@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>네비게이션 & 뱃지 연습 - 16차시</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 p-8">
+  <div class="max-w-6xl mx-auto">
+    <h1 class="text-3xl font-bold mb-8 text-gray-800">네비게이션 바와 뱃지 연습</h1>
+
+    <!-- 네비게이션 바 - 기본 -->
+    <section class="mb-12">
+      <h2 class="text-2xl font-bold mb-6 text-gray-800">1. 네비게이션 바 - 기본</h2>
+      <p class="text-gray-600 mb-6">로고와 메뉴를 양쪽에 배치한 기본 네비게이션 바입니다.</p>
+
+      <nav class="bg-white shadow-md rounded-lg">
+        <div class="max-w-6xl mx-auto px-6 py-4">
+          <div class="flex justify-between items-center">
+            <!-- 로고 -->
+            <div class="text-2xl font-bold text-blue-600">
+              MyPortfolio
+            </div>
+
+            <!-- 메뉴 -->
+            <div class="hidden md:flex space-x-8">
+              <a href="#about" class="text-gray-700 hover:text-blue-600 transition-colors">About</a>
+              <a href="#skills" class="text-gray-700 hover:text-blue-600 transition-colors">Skills</a>
+              <a href="#projects" class="text-gray-700 hover:text-blue-600 transition-colors">Projects</a>
+              <a href="#contact" class="text-gray-700 hover:text-blue-600 transition-colors">Contact</a>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </section>
+
+    <!-- 네비게이션 바 - 고정(Sticky) -->
+    <section class="mb-12">
+      <h2 class="text-2xl font-bold mb-6 text-gray-800">2. 네비게이션 바 - 고정(Sticky)</h2>
+      <p class="text-gray-600 mb-6">스크롤해도 상단에 고정되는 네비게이션 바입니다. 아래로 스크롤해보세요!</p>
+
+      <nav class="sticky top-0 z-50 bg-white shadow-md rounded-lg mb-4">
+        <div class="max-w-6xl mx-auto px-6 py-4">
+          <div class="flex justify-between items-center">
+            <div class="text-2xl font-bold text-blue-600">
+              MyPortfolio
+            </div>
+
+            <div class="hidden md:flex space-x-8">
+              <a href="#about" class="text-gray-700 hover:text-blue-600 font-semibold transition-colors">About</a>
+              <a href="#skills" class="text-gray-700 hover:text-blue-600 font-semibold transition-colors">Skills</a>
+              <a href="#certifications" class="text-gray-700 hover:text-blue-600 font-semibold transition-colors">Certifications</a>
+              <a href="#contact" class="text-gray-700 hover:text-blue-600 font-semibold transition-colors">Contact</a>
+            </div>
+          </div>
+        </div>
+      </nav>
+
+      <!-- 스크롤 확인용 더미 콘텐츠 -->
+      <div class="h-96 bg-gradient-to-b from-blue-50 to-blue-100 rounded-lg flex items-center justify-center">
+        <p class="text-2xl text-gray-600">↓ 아래로 스크롤해서 네비게이션 고정 확인 ↓</p>
+      </div>
+
+      <div class="mt-6 bg-white p-4 rounded-lg">
+        <p class="text-sm text-gray-600 mb-2"><strong>포트폴리오 사용 예:</strong></p>
+        <p class="text-sm text-gray-600">Header를 항상 보이게 유지</p>
+        <p class="text-sm text-gray-600 mt-2"><strong>핵심 클래스:</strong></p>
+        <ul class="text-sm text-gray-600 list-disc list-inside space-y-1 mt-2">
+          <li><code class="bg-gray-100 px-2 py-1 rounded">sticky top-0</code>: 상단에 고정</li>
+          <li><code class="bg-gray-100 px-2 py-1 rounded">z-50</code>: 다른 요소보다 위에 표시</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 뱃지 - 기본형 -->
+    <section class="mb-12">
+      <h2 class="text-2xl font-bold mb-6 text-gray-800">3. 뱃지 - 기본형</h2>
+      <p class="text-gray-600 mb-6">작고 둥근 태그 형태의 뱃지입니다. 기술 스택을 표시할 때 사용합니다.</p>
+
+      <div class="bg-white rounded-xl shadow-md p-6">
+        <h3 class="text-xl font-bold mb-4 text-gray-800">기술 스택별 색상</h3>
+
+        <div class="space-y-4">
+          <!-- 파란색 뱃지 (Frontend) -->
+          <div>
+            <p class="text-sm text-gray-600 mb-2 font-semibold">Frontend</p>
+            <div class="flex flex-wrap gap-2">
+              <span class="bg-blue-100 text-blue-600 px-3 py-1 rounded-full text-sm font-semibold">
+                HTML
+              </span>
+              <span class="bg-blue-100 text-blue-600 px-3 py-1 rounded-full text-sm font-semibold">
+                CSS
+              </span>
+              <span class="bg-blue-100 text-blue-600 px-3 py-1 rounded-full text-sm font-semibold">
+                JavaScript
+              </span>
+            </div>
+          </div>
+
+          <!-- 초록색 뱃지 (Framework) -->
+          <div>
+            <p class="text-sm text-gray-600 mb-2 font-semibold">Framework</p>
+            <div class="flex flex-wrap gap-2">
+              <span class="bg-green-100 text-green-600 px-3 py-1 rounded-full text-sm font-semibold">
+                React
+              </span>
+              <span class="bg-green-100 text-green-600 px-3 py-1 rounded-full text-sm font-semibold">
+                Vue.js
+              </span>
+              <span class="bg-green-100 text-green-600 px-3 py-1 rounded-full text-sm font-semibold">
+                Tailwind CSS
+              </span>
+            </div>
+          </div>
+
+          <!-- 보라색 뱃지 (Backend/Tools) -->
+          <div>
+            <p class="text-sm text-gray-600 mb-2 font-semibold">Backend & Tools</p>
+            <div class="flex flex-wrap gap-2">
+              <span class="bg-purple-100 text-purple-600 px-3 py-1 rounded-full text-sm font-semibold">
+                Node.js
+              </span>
+              <span class="bg-purple-100 text-purple-600 px-3 py-1 rounded-full text-sm font-semibold">
+                MongoDB
+              </span>
+              <span class="bg-purple-100 text-purple-600 px-3 py-1 rounded-full text-sm font-semibold">
+                Git
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-6 bg-white p-4 rounded-lg">
+        <p class="text-sm text-gray-600 mb-2"><strong>포트폴리오 사용 예:</strong></p>
+        <p class="text-sm text-gray-600">Skills 섹션의 기술 스택 태그</p>
+        <p class="text-sm text-gray-600 mt-2"><strong>핵심 클래스:</strong></p>
+        <ul class="text-sm text-gray-600 list-disc list-inside space-y-1 mt-2">
+          <li><code class="bg-gray-100 px-2 py-1 rounded">bg-blue-100 text-blue-600</code>: 연한 배경 + 진한 텍스트</li>
+          <li><code class="bg-gray-100 px-2 py-1 rounded">px-3 py-1</code>: 작은 패딩</li>
+          <li><code class="bg-gray-100 px-2 py-1 rounded">rounded-full</code>: 완전히 둥근 모서리</li>
+          <li><code class="bg-gray-100 px-2 py-1 rounded">text-sm font-semibold</code>: 작은 폰트, 중간 굵기</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 뱃지 - 인라인 블록형 -->
+    <section class="mb-12">
+      <h2 class="text-2xl font-bold mb-6 text-gray-800">4. 뱃지 - 인라인 블록형 (줄바꿈)</h2>
+      <p class="text-gray-600 mb-6">여러 줄로 자동 줄바꿈되는 뱃지입니다. 많은 기술을 표시할 때 유용합니다.</p>
+
+      <div class="bg-white rounded-xl shadow-md p-6">
+        <h3 class="text-xl font-bold mb-4 text-gray-800">보유 기술 전체</h3>
+
+        <div class="flex flex-wrap gap-2">
+          <span class="inline-block bg-blue-100 text-blue-600 px-3 py-1 rounded-full text-sm font-semibold">
+            HTML5
+          </span>
+          <span class="inline-block bg-blue-100 text-blue-600 px-3 py-1 rounded-full text-sm font-semibold">
+            CSS3
+          </span>
+          <span class="inline-block bg-blue-100 text-blue-600 px-3 py-1 rounded-full text-sm font-semibold">
+            JavaScript ES6+
+          </span>
+          <span class="inline-block bg-green-100 text-green-600 px-3 py-1 rounded-full text-sm font-semibold">
+            React
+          </span>
+          <span class="inline-block bg-green-100 text-green-600 px-3 py-1 rounded-full text-sm font-semibold">
+            Vue.js
+          </span>
+          <span class="inline-block bg-green-100 text-green-600 px-3 py-1 rounded-full text-sm font-semibold">
+            Tailwind CSS
+          </span>
+          <span class="inline-block bg-purple-100 text-purple-600 px-3 py-1 rounded-full text-sm font-semibold">
+            Node.js
+          </span>
+          <span class="inline-block bg-purple-100 text-purple-600 px-3 py-1 rounded-full text-sm font-semibold">
+            Express
+          </span>
+          <span class="inline-block bg-purple-100 text-purple-600 px-3 py-1 rounded-full text-sm font-semibold">
+            MongoDB
+          </span>
+          <span class="inline-block bg-gray-100 text-gray-600 px-3 py-1 rounded-full text-sm font-semibold">
+            Git
+          </span>
+          <span class="inline-block bg-gray-100 text-gray-600 px-3 py-1 rounded-full text-sm font-semibold">
+            GitHub
+          </span>
+          <span class="inline-block bg-gray-100 text-gray-600 px-3 py-1 rounded-full text-sm font-semibold">
+            Figma
+          </span>
+        </div>
+      </div>
+
+      <div class="mt-6 bg-white p-4 rounded-lg">
+        <p class="text-sm text-gray-600 mb-2"><strong>포트폴리오 사용 예:</strong></p>
+        <p class="text-sm text-gray-600">Skills 섹션에서 기술을 카테고리별 색상으로 구분</p>
+        <p class="text-sm text-gray-600 mt-2"><strong>핵심 클래스:</strong></p>
+        <ul class="text-sm text-gray-600 list-disc list-inside space-y-1 mt-2">
+          <li><code class="bg-gray-100 px-2 py-1 rounded">flex flex-wrap</code>: Flexbox + 줄바꿈 허용</li>
+          <li><code class="bg-gray-100 px-2 py-1 rounded">gap-2</code>: 뱃지 간 간격</li>
+          <li><code class="bg-gray-100 px-2 py-1 rounded">inline-block</code>: 인라인 블록 요소</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 뱃지 - 자격증/수상 -->
+    <section class="mb-12">
+      <h2 class="text-2xl font-bold mb-6 text-gray-800">5. 뱃지 - 자격증/수상</h2>
+      <p class="text-gray-600 mb-6">아이콘과 함께 표시하는 더 큰 뱃지입니다. 자격증과 수상 내역에 사용합니다.</p>
+
+      <div class="bg-white rounded-xl shadow-md p-6">
+        <h3 class="text-xl font-bold mb-4 text-gray-800">자격증 및 수상 내역</h3>
+
+        <div class="flex flex-wrap gap-3">
+          <span class="inline-block bg-yellow-100 text-yellow-700 px-4 py-2 rounded-full text-sm font-bold">
+            🏆 정보처리기사
+          </span>
+          <span class="inline-block bg-blue-100 text-blue-700 px-4 py-2 rounded-full text-sm font-bold">
+            📜 웹디자인기능사
+          </span>
+          <span class="inline-block bg-green-100 text-green-700 px-4 py-2 rounded-full text-sm font-bold">
+            ⭐ SQLD
+          </span>
+          <span class="inline-block bg-red-100 text-red-700 px-4 py-2 rounded-full text-sm font-bold">
+            🎖️ 해커톤 대상
+          </span>
+          <span class="inline-block bg-purple-100 text-purple-700 px-4 py-2 rounded-full text-sm font-bold">
+            🎓 컴퓨터공학 학사
+          </span>
+          <span class="inline-block bg-pink-100 text-pink-700 px-4 py-2 rounded-full text-sm font-bold">
+            💎 우수 프로젝트상
+          </span>
+        </div>
+      </div>
+
+      <div class="mt-6 bg-white p-4 rounded-lg">
+        <p class="text-sm text-gray-600 mb-2"><strong>포트폴리오 사용 예:</strong></p>
+        <p class="text-sm text-gray-600">Certifications 섹션</p>
+        <p class="text-sm text-gray-600 mt-2"><strong>핵심 클래스:</strong></p>
+        <ul class="text-sm text-gray-600 list-disc list-inside space-y-1 mt-2">
+          <li><code class="bg-gray-100 px-2 py-1 rounded">px-4 py-2</code>: 기본 뱃지보다 큰 패딩</li>
+          <li><code class="bg-gray-100 px-2 py-1 rounded">font-bold</code>: 더 굵은 글씨</li>
+          <li>이모지를 추가하여 시각적 효과 강화</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 뱃지 색상 조합 -->
+    <section class="mb-12">
+      <h2 class="text-2xl font-bold mb-6 text-gray-800">6. 뱃지 색상 조합 가이드</h2>
+      <p class="text-gray-600 mb-6">각 색상별 조합을 참고하여 일관성 있는 디자인을 만드세요.</p>
+
+      <div class="bg-white rounded-xl shadow-md p-6">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div>
+            <p class="text-sm text-gray-600 mb-2 font-semibold">Blue (기본)</p>
+            <span class="inline-block bg-blue-100 text-blue-600 px-3 py-1 rounded-full text-sm font-semibold">
+              bg-blue-100 text-blue-600
+            </span>
+          </div>
+
+          <div>
+            <p class="text-sm text-gray-600 mb-2 font-semibold">Green (성공)</p>
+            <span class="inline-block bg-green-100 text-green-600 px-3 py-1 rounded-full text-sm font-semibold">
+              bg-green-100 text-green-600
+            </span>
+          </div>
+
+          <div>
+            <p class="text-sm text-gray-600 mb-2 font-semibold">Purple (특별)</p>
+            <span class="inline-block bg-purple-100 text-purple-600 px-3 py-1 rounded-full text-sm font-semibold">
+              bg-purple-100 text-purple-600
+            </span>
+          </div>
+
+          <div>
+            <p class="text-sm text-gray-600 mb-2 font-semibold">Yellow (강조)</p>
+            <span class="inline-block bg-yellow-100 text-yellow-700 px-3 py-1 rounded-full text-sm font-semibold">
+              bg-yellow-100 text-yellow-700
+            </span>
+          </div>
+
+          <div>
+            <p class="text-sm text-gray-600 mb-2 font-semibold">Red (중요)</p>
+            <span class="inline-block bg-red-100 text-red-700 px-3 py-1 rounded-full text-sm font-semibold">
+              bg-red-100 text-red-700
+            </span>
+          </div>
+
+          <div>
+            <p class="text-sm text-gray-600 mb-2 font-semibold">Gray (중립)</p>
+            <span class="inline-block bg-gray-100 text-gray-600 px-3 py-1 rounded-full text-sm font-semibold">
+              bg-gray-100 text-gray-600
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 실습 영역 -->
+    <section class="mb-12">
+      <h2 class="text-2xl font-bold mb-4 text-gray-800">💡 실습 영역</h2>
+      <div class="bg-yellow-50 border-2 border-yellow-300 rounded-lg p-6">
+        <h3 class="text-xl font-bold mb-4 text-gray-800">과제: 나만의 기술 스택 만들기</h3>
+        <p class="text-gray-600 mb-4">본인이 사용할 수 있는 기술 스택을 뱃지로 만들어보세요!</p>
+
+        <div class="bg-white rounded-xl shadow-md p-6">
+          <h3 class="text-xl font-bold mb-4 text-gray-800">내 기술 스택</h3>
+
+          <div class="flex flex-wrap gap-2">
+            <!-- 여기에 본인의 기술 스택을 추가하세요! -->
+            <span class="inline-block bg-blue-100 text-blue-600 px-3 py-1 rounded-full text-sm font-semibold">
+              HTML
+            </span>
+            <span class="inline-block bg-blue-100 text-blue-600 px-3 py-1 rounded-full text-sm font-semibold">
+              CSS
+            </span>
+            <!-- 더 추가하세요! -->
+          </div>
+        </div>
+
+        <div class="mt-6 bg-white p-4 rounded-lg">
+          <p class="text-sm text-gray-600 mb-2"><strong>힌트:</strong></p>
+          <ul class="text-sm text-gray-600 list-disc list-inside space-y-1">
+            <li>카테고리별로 색상을 다르게 지정 (Frontend=파랑, Framework=초록, Backend=보라)</li>
+            <li>flex flex-wrap gap-2로 자동 줄바꿈</li>
+            <li>inline-block으로 인라인 블록 요소 만들기</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 클래스 참고표 -->
+    <section class="mb-12">
+      <h2 class="text-2xl font-bold mb-4 text-gray-800">📚 자주 사용하는 네비게이션 & 뱃지 클래스</h2>
+      <div class="bg-white rounded-lg shadow-md overflow-hidden">
+        <table class="w-full text-left">
+          <thead class="bg-gray-100">
+            <tr>
+              <th class="px-6 py-3 text-sm font-semibold text-gray-700">분류</th>
+              <th class="px-6 py-3 text-sm font-semibold text-gray-700">클래스</th>
+              <th class="px-6 py-3 text-sm font-semibold text-gray-700">설명</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-gray-200">
+            <tr>
+              <td class="px-6 py-4 text-sm text-gray-600">레이아웃</td>
+              <td class="px-6 py-4 text-sm font-mono text-blue-600">flex justify-between</td>
+              <td class="px-6 py-4 text-sm text-gray-600">양쪽 정렬</td>
+            </tr>
+            <tr>
+              <td class="px-6 py-4 text-sm text-gray-600">반응형</td>
+              <td class="px-6 py-4 text-sm font-mono text-blue-600">hidden md:flex</td>
+              <td class="px-6 py-4 text-sm text-gray-600">모바일 숨김, 데스크탑 표시</td>
+            </tr>
+            <tr>
+              <td class="px-6 py-4 text-sm text-gray-600">간격</td>
+              <td class="px-6 py-4 text-sm font-mono text-blue-600">space-x-8</td>
+              <td class="px-6 py-4 text-sm text-gray-600">가로 간격</td>
+            </tr>
+            <tr>
+              <td class="px-6 py-4 text-sm text-gray-600">고정</td>
+              <td class="px-6 py-4 text-sm font-mono text-blue-600">sticky top-0 z-50</td>
+              <td class="px-6 py-4 text-sm text-gray-600">상단 고정 + 최상위</td>
+            </tr>
+            <tr>
+              <td class="px-6 py-4 text-sm text-gray-600">뱃지 색상</td>
+              <td class="px-6 py-4 text-sm font-mono text-blue-600">bg-blue-100 text-blue-600</td>
+              <td class="px-6 py-4 text-sm text-gray-600">연한 배경 + 진한 텍스트</td>
+            </tr>
+            <tr>
+              <td class="px-6 py-4 text-sm text-gray-600">뱃지 크기</td>
+              <td class="px-6 py-4 text-sm font-mono text-blue-600">px-3 py-1</td>
+              <td class="px-6 py-4 text-sm text-gray-600">작은 패딩</td>
+            </tr>
+            <tr>
+              <td class="px-6 py-4 text-sm text-gray-600">뱃지 모양</td>
+              <td class="px-6 py-4 text-sm font-mono text-blue-600">rounded-full</td>
+              <td class="px-6 py-4 text-sm text-gray-600">완전히 둥글게</td>
+            </tr>
+            <tr>
+              <td class="px-6 py-4 text-sm text-gray-600">줄바꿈</td>
+              <td class="px-6 py-4 text-sm font-mono text-blue-600">flex flex-wrap gap-2</td>
+              <td class="px-6 py-4 text-sm text-gray-600">Flex + 줄바꿈 + 간격</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+  </div>
+</body>
+</html>

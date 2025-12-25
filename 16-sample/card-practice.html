@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>카드 컴포넌트 연습 - 16차시</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 p-8">
+  <div class="max-w-6xl mx-auto">
+    <h1 class="text-3xl font-bold mb-8 text-gray-800">카드 컴포넌트 연습</h1>
+
+    <!-- 기본 카드 -->
+    <section class="mb-12">
+      <h2 class="text-2xl font-bold mb-6 text-gray-800">1. 기본 카드</h2>
+      <p class="text-gray-600 mb-6">흰색 배경에 그림자 효과를 준 기본 카드입니다.</p>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-white rounded-xl shadow-md p-6">
+          <h3 class="text-xl font-bold mb-2 text-gray-800">HTML/CSS</h3>
+          <p class="text-gray-600">
+            웹 페이지의 구조와 스타일을 설계하고 구현할 수 있습니다.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-xl shadow-md p-6">
+          <h3 class="text-xl font-bold mb-2 text-gray-800">JavaScript</h3>
+          <p class="text-gray-600">
+            동적인 웹 애플리케이션을 개발할 수 있습니다.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-xl shadow-md p-6">
+          <h3 class="text-xl font-bold mb-2 text-gray-800">React</h3>
+          <p class="text-gray-600">
+            컴포넌트 기반 UI를 효율적으로 구축할 수 있습니다.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 이미지 카드 -->
+    <section class="mb-12">
+      <h2 class="text-2xl font-bold mb-6 text-gray-800">2. 이미지 카드</h2>
+      <p class="text-gray-600 mb-6">상단에 이미지가 있는 카드입니다. 프로젝트나 블로그 포스트에 사용합니다.</p>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="bg-white rounded-xl shadow-md overflow-hidden">
+          <img
+            src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=400&h=200&fit=crop"
+            alt="프로젝트"
+            class="w-full h-48 object-cover"
+          >
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2 text-gray-800">포트폴리오 웹사이트</h3>
+            <p class="text-gray-600 mb-4">
+              Tailwind CSS를 활용한 반응형 포트폴리오 사이트
+            </p>
+            <div class="flex gap-2">
+              <span class="text-sm bg-blue-100 text-blue-600 px-3 py-1 rounded-full">HTML</span>
+              <span class="text-sm bg-blue-100 text-blue-600 px-3 py-1 rounded-full">Tailwind</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-xl shadow-md overflow-hidden">
+          <img
+            src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=400&h=200&fit=crop"
+            alt="프로젝트"
+            class="w-full h-48 object-cover"
+          >
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2 text-gray-800">쇼핑몰 웹사이트</h3>
+            <p class="text-gray-600 mb-4">
+              React를 활용한 전자상거래 플랫폼
+            </p>
+            <div class="flex gap-2">
+              <span class="text-sm bg-green-100 text-green-600 px-3 py-1 rounded-full">React</span>
+              <span class="text-sm bg-green-100 text-green-600 px-3 py-1 rounded-full">Node.js</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hover 효과 카드 -->
+    <section class="mb-12">
+      <h2 class="text-2xl font-bold mb-6 text-gray-800">3. Hover 효과 카드</h2>
+      <p class="text-gray-600 mb-6">마우스를 올리면 위로 올라가고 그림자가 진해지는 인터랙티브 카드입니다.</p>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 cursor-pointer">
+          <div class="text-4xl mb-4">💼</div>
+          <h3 class="text-xl font-bold mb-2 text-gray-800">Frontend Developer</h3>
+          <p class="text-gray-600 text-sm">2022.03 - 2024.12</p>
+        </div>
+
+        <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 cursor-pointer">
+          <div class="text-4xl mb-4">🎓</div>
+          <h3 class="text-xl font-bold mb-2 text-gray-800">정보처리기사</h3>
+          <p class="text-gray-600 text-sm">2023.06 취득</p>
+        </div>
+
+        <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 cursor-pointer">
+          <div class="text-4xl mb-4">🏆</div>
+          <h3 class="text-xl font-bold mb-2 text-gray-800">웹 개발 공모전</h3>
+          <p class="text-gray-600 text-sm">2024.09 대상</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 색상 변형 카드 -->
+    <section class="mb-12">
+      <h2 class="text-2xl font-bold mb-6 text-gray-800">4. 색상 변형 카드</h2>
+      <p class="text-gray-600 mb-6">배경색을 변경하여 다른 느낌의 카드를 만들 수 있습니다.</p>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-blue-50 rounded-xl shadow-md p-6 border-2 border-blue-200">
+          <div class="text-4xl mb-4">📘</div>
+          <h3 class="text-xl font-bold mb-2 text-blue-800">Frontend</h3>
+          <p class="text-blue-600 text-sm">
+            HTML, CSS, JavaScript, React를 다룰 수 있습니다.
+          </p>
+        </div>
+
+        <div class="bg-green-50 rounded-xl shadow-md p-6 border-2 border-green-200">
+          <div class="text-4xl mb-4">🟢</div>
+          <h3 class="text-xl font-bold mb-2 text-green-800">Backend</h3>
+          <p class="text-green-600 text-sm">
+            Node.js, Express, MongoDB를 활용할 수 있습니다.
+          </p>
+        </div>
+
+        <div class="bg-purple-50 rounded-xl shadow-md p-6 border-2 border-purple-200">
+          <div class="text-4xl mb-4">🟣</div>
+          <h3 class="text-xl font-bold mb-2 text-purple-800">DevOps</h3>
+          <p class="text-purple-600 text-sm">
+            Git, Docker, AWS를 사용할 수 있습니다.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 실습 영역 -->
+    <section class="mb-12">
+      <h2 class="text-2xl font-bold mb-4 text-gray-800">💡 실습 영역</h2>
+      <div class="bg-yellow-50 border-2 border-yellow-300 rounded-lg p-6">
+        <h3 class="text-xl font-bold mb-4 text-gray-800">과제: 나만의 카드 만들기</h3>
+        <p class="text-gray-600 mb-4">아래에 본인만의 카드를 추가해보세요!</p>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- 기존 카드 3개 -->
+          <div class="bg-white rounded-xl shadow-md p-6">
+            <h3 class="text-xl font-bold mb-2 text-gray-800">Python</h3>
+            <p class="text-gray-600">
+              데이터 분석과 머신러닝을 할 수 있습니다.
+            </p>
+          </div>
+
+          <div class="bg-white rounded-xl shadow-md p-6">
+            <h3 class="text-xl font-bold mb-2 text-gray-800">TypeScript</h3>
+            <p class="text-gray-600">
+              타입 안정성을 갖춘 JavaScript를 작성합니다.
+            </p>
+          </div>
+
+          <div class="bg-white rounded-xl shadow-md p-6">
+            <h3 class="text-xl font-bold mb-2 text-gray-800">SQL</h3>
+            <p class="text-gray-600">
+              데이터베이스를 설계하고 쿼리를 작성합니다.
+            </p>
+          </div>
+
+          <!-- 여기에 4번째 카드를 추가하세요! -->
+          <div class="bg-pink-50 rounded-xl shadow-md p-6 border-2 border-pink-200">
+            <div class="text-4xl mb-4">✨</div>
+            <h3 class="text-xl font-bold mb-2 text-pink-800">나만의 카드</h3>
+            <p class="text-pink-600">
+              자유롭게 수정해보세요!
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 클래스 참고표 -->
+    <section class="mb-12">
+      <h2 class="text-2xl font-bold mb-4 text-gray-800">📚 자주 사용하는 카드 클래스</h2>
+      <div class="bg-white rounded-lg shadow-md overflow-hidden">
+        <table class="w-full text-left">
+          <thead class="bg-gray-100">
+            <tr>
+              <th class="px-6 py-3 text-sm font-semibold text-gray-700">분류</th>
+              <th class="px-6 py-3 text-sm font-semibold text-gray-700">클래스</th>
+              <th class="px-6 py-3 text-sm font-semibold text-gray-700">설명</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-gray-200">
+            <tr>
+              <td class="px-6 py-4 text-sm text-gray-600">배경</td>
+              <td class="px-6 py-4 text-sm font-mono text-blue-600">bg-white</td>
+              <td class="px-6 py-4 text-sm text-gray-600">흰색 배경</td>
+            </tr>
+            <tr>
+              <td class="px-6 py-4 text-sm text-gray-600">둥글기</td>
+              <td class="px-6 py-4 text-sm font-mono text-blue-600">rounded-xl</td>
+              <td class="px-6 py-4 text-sm text-gray-600">큰 모서리 둥글기</td>
+            </tr>
+            <tr>
+              <td class="px-6 py-4 text-sm text-gray-600">그림자</td>
+              <td class="px-6 py-4 text-sm font-mono text-blue-600">shadow-md</td>
+              <td class="px-6 py-4 text-sm text-gray-600">중간 그림자</td>
+            </tr>
+            <tr>
+              <td class="px-6 py-4 text-sm text-gray-600">패딩</td>
+              <td class="px-6 py-4 text-sm font-mono text-blue-600">p-6</td>
+              <td class="px-6 py-4 text-sm text-gray-600">전체 패딩 1.5rem</td>
+            </tr>
+            <tr>
+              <td class="px-6 py-4 text-sm text-gray-600">레이아웃</td>
+              <td class="px-6 py-4 text-sm font-mono text-blue-600">grid grid-cols-1 md:grid-cols-3</td>
+              <td class="px-6 py-4 text-sm text-gray-600">모바일 1열, 데스크탑 3열</td>
+            </tr>
+            <tr>
+              <td class="px-6 py-4 text-sm text-gray-600">간격</td>
+              <td class="px-6 py-4 text-sm font-mono text-blue-600">gap-6</td>
+              <td class="px-6 py-4 text-sm text-gray-600">카드 간 간격 1.5rem</td>
+            </tr>
+            <tr>
+              <td class="px-6 py-4 text-sm text-gray-600">호버</td>
+              <td class="px-6 py-4 text-sm font-mono text-blue-600">hover:shadow-2xl</td>
+              <td class="px-6 py-4 text-sm text-gray-600">호버 시 큰 그림자</td>
+            </tr>
+            <tr>
+              <td class="px-6 py-4 text-sm text-gray-600">이동</td>
+              <td class="px-6 py-4 text-sm font-mono text-blue-600">hover:-translate-y-2</td>
+              <td class="px-6 py-4 text-sm text-gray-600">호버 시 위로 8px 이동</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+  </div>
+</body>
+</html>

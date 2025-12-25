@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Step 3: Certifications & CTA 섹션</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50">
+
+  <!-- Header (Sticky Navigation) -->
+  <header class="sticky top-0 z-50 bg-white shadow-md">
+    <nav class="max-w-6xl mx-auto px-6 py-4">
+      <div class="flex justify-between items-center">
+        <!-- Logo -->
+        <div class="text-2xl font-bold text-blue-600">
+          YS.Kim
+        </div>
+        <!-- Navigation Menu -->
+        <div class="hidden md:flex space-x-8">
+          <a href="#hero" class="text-gray-700 hover:text-blue-600 font-semibold transition-colors">Home</a>
+          <a href="#projects" class="text-gray-700 hover:text-blue-600 font-semibold transition-colors">Projects</a>
+          <a href="#about" class="text-gray-700 hover:text-blue-600 font-semibold transition-colors">About</a>
+          <a href="#skills" class="text-gray-700 hover:text-blue-600 font-semibold transition-colors">Skills</a>
+          <a href="#certifications" class="text-gray-700 hover:text-blue-600 font-semibold transition-colors">Certifications</a>
+          <a href="#contact" class="text-gray-700 hover:text-blue-600 font-semibold transition-colors">Contact</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Certifications Section (Badges) -->
+  <section id="certifications" class="py-20 bg-gray-50">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="text-center mb-12">
+        <h2 class="text-4xl font-bold text-gray-800 mb-4">Certifications</h2>
+        <p class="text-lg text-gray-600">자격증 및 수상 내역</p>
+      </div>
+
+      <div class="flex flex-wrap justify-center gap-4">
+        <span class="inline-block bg-yellow-100 text-yellow-700 px-6 py-3 rounded-full text-base font-bold shadow-md">
+          🏆 정보처리기사
+        </span>
+        <span class="inline-block bg-blue-100 text-blue-700 px-6 py-3 rounded-full text-base font-bold shadow-md">
+          📜 웹디자인기능사
+        </span>
+        <span class="inline-block bg-green-100 text-green-700 px-6 py-3 rounded-full text-base font-bold shadow-md">
+          ⭐ SQLD
+        </span>
+        <span class="inline-block bg-red-100 text-red-700 px-6 py-3 rounded-full text-base font-bold shadow-md">
+          🎖️ 공개SW 해커톤 대상
+        </span>
+        <span class="inline-block bg-purple-100 text-purple-700 px-6 py-3 rounded-full text-base font-bold shadow-md">
+          🎓 컴퓨터공학 학사
+        </span>
+        <span class="inline-block bg-pink-100 text-pink-700 px-6 py-3 rounded-full text-base font-bold shadow-md">
+          💎 우수 프로젝트상
+        </span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section id="contact" class="py-20 bg-gradient-to-r from-blue-600 to-purple-600 text-white">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <h2 class="text-4xl font-bold mb-4">함께 일하고 싶으신가요?</h2>
+      <p class="text-xl mb-8">
+        프로젝트 문의나 협업 제안은 언제든 환영합니다
+      </p>
+      <div class="flex flex-col md:flex-row gap-4 justify-center">
+        <a href="mailto:youngsu.kim@email.com" class="bg-white text-blue-600 px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition-colors text-lg">
+          이메일 보내기
+        </a>
+        <a href="https://github.com" target="_blank" class="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-blue-600 transition-all text-lg">
+          GitHub 보기
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-300 py-12">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+        <!-- About -->
+        <div>
+          <h3 class="text-xl font-bold text-white mb-4">YS.Kim</h3>
+          <p class="text-gray-400">
+            사용자 경험을 최우선으로 생각하는<br>
+            Frontend Developer
+          </p>
+        </div>
+
+        <!-- Links -->
+        <div>
+          <h3 class="text-xl font-bold text-white mb-4">Links</h3>
+          <ul class="space-y-2">
+            <li><a href="#projects" class="hover:text-white transition-colors">Projects</a></li>
+            <li><a href="#about" class="hover:text-white transition-colors">About</a></li>
+            <li><a href="#skills" class="hover:text-white transition-colors">Skills</a></li>
+            <li><a href="#certifications" class="hover:text-white transition-colors">Certifications</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div>
+          <h3 class="text-xl font-bold text-white mb-4">Contact</h3>
+          <ul class="space-y-2">
+            <li>📧 youngsu.kim@email.com</li>
+            <li>📱 010-1234-5678</li>
+            <li>🔗 <a href="#" class="hover:text-white transition-colors">GitHub</a></li>
+            <li>🔗 <a href="#" class="hover:text-white transition-colors">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="border-t border-gray-700 pt-8 text-center text-gray-400">
+        <p>&copy; 2024 김영수. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
